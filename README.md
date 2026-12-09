@@ -88,15 +88,21 @@ Cosmetics_Sales_Analysis_Dashboard/
 └── README.md
 ```
 
-## 📷 Dashboard Preview
 
-The Power BI dashboard includes three pages:
+## 📸 Dashboard Preview
 
-- Overview
-- Market Analysis
-- Segment & Categories
+### 1. Overview Dashboard
 
-Refer to the PDF file in this repository to explore the dashboard screenshots and visualizations.
+![Overview Dashboard](images/overview.png)
+
+### 2. Market Analysis Dashboard
+
+![Market Analysis Dashboard](images/market-analysis.png)
+
+### 3. Segment & Categories Dashboard
+
+![Segment & Categories Dashboard](images/segment-categories.png)
+
 
 ## 💡 Skills Demonstrated
 
